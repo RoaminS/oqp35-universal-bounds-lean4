@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OpenQuantumProblem35.ame_11_3_point_prob_le",
+    "OpenQuantumProblem35.ame_11_3_support_ge_729",
+    "OpenQuantumProblem35.ame_11_3_support_gap_729_761",
+    "OpenQuantumProblem35.ame_11_3_saturation_shell_masses",
+    "OpenQuantumProblem35.ame_composite_binary_purity_and_rank_8",
+    "OpenQuantumProblem35.ame_composite_binary_purity_and_rank_10",
+    "OpenQuantumProblem35.ame_composite_binary_purity_and_rank_11",
+    "OpenQuantumProblem35.ame_composite_binary_purity_and_rank_12",
+    "OpenQuantumProblem35.ame_11_6_ten_qutrit_purity_and_rank",
+    "OpenQuantumProblem35.ame_11_6_conditioned_trit_purity_and_rank"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

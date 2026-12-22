@@ -1,0 +1,166 @@
+{
+  "ok": true,
+  "lean_root": "/content/math_work/oqp35_universal_bounds_v3_work/lean_project",
+  "warm_mode": true,
+  "warm_cache_hit": true,
+  "sync_stats": {
+    "changed": 2,
+    "unchanged": 29,
+    "removed": 0
+  },
+  "targets": [],
+  "cache_get_rc": 0,
+  "lake_build_rc": 0,
+  "audit_check_rc": 0,
+  "comparator_rc": 0,
+  "forbidden_hits": [],
+  "axioms_by_theorem": {
+    "OpenQuantumProblem35.ame_11_3_point_prob_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_11_3_support_ge_729": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_11_3_support_gap_729_761": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_11_3_saturation_shell_masses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_composite_binary_purity_and_rank_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_composite_binary_purity_and_rank_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_composite_binary_purity_and_rank_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_composite_binary_purity_and_rank_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_11_6_ten_qutrit_purity_and_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.ame_11_6_conditioned_trit_purity_and_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.bell_isAME": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.exists_ame_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.not_exists_ame_qubits_8_10_11_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.uniform_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.uniform_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.saturation_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.flat_bits_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.flat_bits_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.flat_bits_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.flat_bits_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.flat_joint6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.flat_joint2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.born_third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.rank_ge_of_purity_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.Shadow.completeness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.Shadow.joint_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.Shadow.feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.Shadow.twirl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem35.Shadow.psd_transforms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "bad_axioms": {},
+  "elapsed_seconds": 202.13
+}

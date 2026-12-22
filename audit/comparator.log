@@ -1,0 +1,32 @@
+error: `lake comparator` needs `bwrap` to sandbox the code it checks, and it was not found.
+
+  Install `bubblewrap` from your distribution and put `bwrap` on PATH, or set
+  COMPARATOR_BWRAP to its full path. It needs either unprivileged user
+  namespaces or a `bwrap` installed setuid root, which is how distributions
+  that disable them ship it.
+
+
+--- FALLBACK (--inadvisably-no-sandbox inside Colab container) ---
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:164:8: declaration uses `sorry`
+warning: Challenge.lean:170:8: declaration uses `sorry`
+warning: Challenge.lean:177:8: declaration uses `sorry`
+warning: Challenge.lean:185:8: declaration uses `sorry`
+warning: Challenge.lean:197:8: declaration uses `sorry`
+warning: Challenge.lean:205:8: declaration uses `sorry`
+warning: Challenge.lean:213:8: declaration uses `sorry`
+warning: Challenge.lean:221:8: declaration uses `sorry`
+warning: Challenge.lean:229:8: declaration uses `sorry`
+warning: Challenge.lean:236:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OpenQuantumProblem35.ame_11_3_point_prob_le, OpenQuantumProblem35.ame_11_3_support_ge_729, OpenQuantumProblem35.ame_11_3_support_gap_729_761, OpenQuantumProblem35.ame_11_3_saturation_shell_masses, OpenQuantumProblem35.ame_composite_binary_purity_and_rank_8, OpenQuantumProblem35.ame_composite_binary_purity_and_rank_10, OpenQuantumProblem35.ame_composite_binary_purity_and_rank_11, OpenQuantumProblem35.ame_composite_binary_purity_and_rank_12, OpenQuantumProblem35.ame_11_6_ten_qutrit_purity_and_rank, OpenQuantumProblem35.ame_11_6_conditioned_trit_purity_and_rank, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18302 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OpenQuantumProblem35.ame_11_3_point_prob_le, OpenQuantumProblem35.ame_11_3_support_ge_729, OpenQuantumProblem35.ame_11_3_support_gap_729_761, OpenQuantumProblem35.ame_11_3_saturation_shell_masses, OpenQuantumProblem35.ame_composite_binary_purity_and_rank_8, OpenQuantumProblem35.ame_composite_binary_purity_and_rank_10, OpenQuantumProblem35.ame_composite_binary_purity_and_rank_11, OpenQuantumProblem35.ame_composite_binary_purity_and_rank_12, OpenQuantumProblem35.ame_11_6_ten_qutrit_purity_and_rank, OpenQuantumProblem35.ame_11_6_conditioned_trit_purity_and_rank, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+

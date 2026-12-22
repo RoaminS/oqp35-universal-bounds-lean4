@@ -1,0 +1,40 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Universal Support, Purity, and Inter-Register Schmidt Rank Bounds on Open Quantum Problem 35 (AME States) in Lean 4",
+  "description": "Machine-checked Lean 4 (v4.36.0, Mathlib fc4f59e5, 27 P1 module files, 2,996 lines) certifying 10 unconditional (ansatz-free) comparator declarations under namespace OpenQuantumProblem35 over the 13 definitions of google-deepmind/formal-conjectures (OpenQuantumProblems/35.lean) plus 19 separately axiom-audited witnesses and support lemmas on AME(11, 3) point/support/shell bounds, composite AME(n, 2p) binary-register purity and Schmidt rank bounds (n = 8, 10, 11, 12), and AME(11, 6) 10-qutrit and conditioned trit-slice bounds.",
+  "version": "v1.0.0",
+  "datePublished": "2026-12-22",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "programmingLanguage": [
+    "Lean 4",
+    "Python"
+  ],
+  "runtimePlatform": "leanprover/lean4:v4.36.0",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Romain",
+      "familyName": "Kocupyr",
+      "@id": "https://orcid.org/0009-0004-3798-8232"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Formal Verification",
+    "Mathlib",
+    "Palomar Registry",
+    "Open Quantum Problem 35",
+    "AME states",
+    "Quantum shadow inequalities",
+    "Schmidt rank"
+  ],
+  "developmentStatus": "active",
+  "codeRepository": "https://github.com/RoaminS/oqp35-universal-bounds-lean4",
+  "url": "https://github.com/RoaminS/oqp35-universal-bounds-lean4",
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "name": "Comparator-checked Lean 4 formalization (10 theorems + 19 audited witnesses/lemmas)",
+    "url": "https://github.com/RoaminS/oqp35-universal-bounds-lean4/blob/main/docs/PROOF_OQP35_UNIVERSAL.md"
+  }
+}

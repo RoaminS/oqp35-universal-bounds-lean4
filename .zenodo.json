@@ -1,0 +1,55 @@
+{
+  "title": "Universal Support, Purity, and Inter-Register Schmidt Rank Bounds on Open Quantum Problem 35 (AME States) in Lean 4",
+  "upload_type": "software",
+  "description": "Machine-checked Lean 4 (v4.36.0, Mathlib fc4f59e5, 27 P1 module files, 2,996 lines total; 26 checked proof, definition, and witness modules totaling 2,753 lines with zero sorry, zero native_decide, and zero proof warnings) certifying 10 unconditional (ansatz-free) comparator theorems under namespace OpenQuantumProblem35 over the 13 definitions of google-deepmind/formal-conjectures (FormalConjectures/OpenQuantumProblems/35.lean; self-contained Mathlib-only Challenge.lean mirrored byte-for-byte with OQP35Universal/Defs.lean) plus 19 separately axiom-audited witnesses and support lemmas (29/29 strictly on [propext, Classical.choice, Quot.sound]). Certifies: for every AME(11, 3) state, point probability <= 1/729, support >= 729, support gap |supp| = 729 or |supp| >= 761 (T1-T3 using zero auxiliary definitions beyond upstream 35.lean), and exact saturation Hamming shells (132, 132, 330, 110, 24)/729; for every composite AME(n, 2p) (p >= 1), binary-register purity <= 3/16, 1/4, 1/2, 5/64 and inter-register Schmidt rank >= 6, 4, 2, 13 for n = 8, 10, 11, 12 (yielding qubit non-existence for n in {8, 10, 11, 12} at p = 1 in NonVacuity.lean); and for every AME(11, 6) state, purity <= 101/420 and Schmidt rank >= 5 across (10 qubits x 1 full quhex) | (10 qutrits) plus conditioned trit-slice trace = 1, purity <= 1/2, and rank >= 2. Both ExistsAME 11 3 and ExistsAME 11 6 remain open.",
+  "creators": [
+    {
+      "name": "Kocupyr, Romain",
+      "orcid": "https://orcid.org/0009-0004-3798-8232"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Mathlib",
+    "Palomar Registry",
+    "Open Quantum Problem 35",
+    "absolutely maximally entangled states",
+    "AME states",
+    "quantum shadow inequalities",
+    "Schmidt rank",
+    "quantum MacWilliams identity",
+    "quant-ph",
+    "math-ph",
+    "math.CO"
+  ],
+  "version": "v1.0.0",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "arxiv",
+      "identifier": "arXiv:quant-ph/9611001",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "scheme": "arxiv",
+      "identifier": "arXiv:1608.06228",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "scheme": "arxiv",
+      "identifier": "arXiv:1708.06298",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
